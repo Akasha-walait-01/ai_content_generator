@@ -258,9 +258,10 @@ def main():
             st.markdown("""
             - ✅ **Google Gemini** (gemini-2.5-flash)
             - ✅ **OpenRouter** (openrouter/free)
-            - ✅ **Groq** (gpt-oss-20b)
+            - ✅ **Groq** (openai/gpt-oss-20b)
             - ✅ **Cohere** (command-r-plus-08-2024)
             - ✅ **SambaNova** (Meta-Llama-3.3-70B)
+            - 🔄 **SambaNova Fallback** (gpt-oss-120b)
             """)
         
         st.caption("💡 All models are on free tier")
